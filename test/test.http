@@ -1,0 +1,8 @@
+GET http://localhost:8080/generate_204 HTTP/1.1
+
+###
+
+GET http://localhost:8080/generate_404 HTTP/1.1
+
+###
+
